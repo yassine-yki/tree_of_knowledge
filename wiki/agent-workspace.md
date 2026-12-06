@@ -9,6 +9,13 @@ Cred compares an agent to a capable new hire. Give it the files it needs, an exa
 - Set boundaries for action. Cred lets the agent edit local drafts and asks it to get approval before sending, spending, or publishing.
 - Turn recurring feedback into instructions. A correction saved in AGENTS.md can guide the next session.
 
-## How this applies to our wiki
+## How feedback reaches the next task
 
-This entry can become a worked example. If the summary feels too long or misses the point, revise it first. Once it reads well, link it from the [wiki instructions](../AGENTS.md) so future summaries have a concrete reference.
+```mermaid
+flowchart TD
+    A["Start a task using project files and AGENTS.md"] --> B["Draft and check the work"]
+    B --> C{"What needs correcting?"}
+    C -->|A detail specific to this task| D["Revise the draft"]
+    C -->|A recurring preference| E["Revise the draft and update AGENTS.md"]
+    E -->|Next task| A
+```
