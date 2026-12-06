@@ -9,6 +9,16 @@ Cred compares an agent to a capable new hire. Give it the files it needs, an exa
 - Set boundaries for action. Cred lets the agent edit local drafts and asks it to get approval before sending, spending, or publishing.
 - Turn recurring feedback into instructions. A correction saved in AGENTS.md can guide the next session.
 
+## Why the workspace matters
+
+Cred uses the word *harness* for the software around the model. Think about what happens when you ask an agent to update a wiki. To do that job it needs to open the existing pages, find the right one, edit it, and read the result. The model can decide which steps to take. The surrounding software provides the file access that makes those steps possible. The project folder supplies a third ingredient: evidence about what a good edit looks like in this particular wiki. [Cred’s guide](../raw/cryptocred-ai-agents.md)
+
+## A worked example from this wiki
+
+Suppose two posts discuss the same idea and you ask, “Add the second post to my wiki.” Creating a new page and expanding the first page are both reasonable readings of that request. Here, the index lets the agent find the existing topic, and the wiki instructions tell it to update the closest match. A useful check is to open the revised page and ask whether a reader can tell what the second author contributed and follow the link back to that post.
+
+Now suppose you review the result and say, “I still don’t understand why the author thinks this works.” The immediate fix is to restore the missing reasoning. If you want that depth throughout the wiki, the lasting fix is to record the preference in the project instructions. A fresh conversation about a different article can then benefit from the same editorial decision.
+
 ## How feedback reaches the next task
 
 ```mermaid
