@@ -1,0 +1,11 @@
+# When does thinking change what you see?
+
+Joe Carlsmith describes a familiar experience from working on AI risk. He can trace an argument about a future AI system fluently and still feel unsure what concrete behavior he expects to see. At other times, an encounter as mundane as asking a model about a beeping garage-door opener gives him something definite to reason from. Now he can ask what capabilities would have to change for the future he imagines to come about. [Carlsmith’s essay](../raw/carlsmith-thinking.md)
+
+Carlsmith distinguishes five questions that can come apart. What in the world am I trying to understand? Do I believe the concepts I am using pick out something real? Did I work anything out this time through? Could the evidence move me away from the position I started with? Do I feel the stakes of the question? A competitive debater can do original, demanding intellectual work while defending whichever side they were assigned. A familiar calculation can give a trustworthy answer with little emotional engagement. These distinctions make “real” a description of several experiences, an imperfect guide to when to look closer. Feeling intellectually alive is no guarantee of being right. [Carlsmith’s distinctions and caveats](../raw/carlsmith-thinking.md)
+
+## Trying it on a claim
+
+Imagine writing “this agent understands policy reports.” In this wiki example, pause over *understands*. Would you expect the agent to locate a relevant paragraph? To recognize that one clause in an otherwise accurate summary overstates the evidence? Picture it succeeding at the first task and failing at the second. If that outcome would change what you mean by the claim, you now have a question you can investigate. RAND’s benchmark supplies a real case remarkably close to that hypothetical. [Reading policy reports faithfully](policy-claim-faithfulness.md)
+
+Carlsmith suggests slowing down at the point of genuine curiosity, imagining possible worlds in which each side is right, and remembering why the answer matters. Those moves cost attention. His reason to spend it on questions about AI is that the future will turn out some particular way, however satisfying any argument about it feels today. [Original essay](../raw/carlsmith-thinking.md)
