@@ -29,3 +29,11 @@ flowchart TD
     C -->|A recurring preference| E["Revise the draft and update AGENTS.md"]
     E -->|Next task| A
 ```
+
+## When should feedback become a standing rule?
+
+A user saying “I guess so?” can settle one question. Imagine a later agent finding those words recorded as binding policy. What question was the user answering? Did they intend the answer to apply next time? The cartoon Minh Nguyen quotes captures how easily a tentative answer can gain authority as it travels through a project’s history. [Post and quoted cartoon](../raw/minhnguyen-agent-rules.md)
+
+Cred explains the benefit of remembering feedback. Nguyen focuses on the cost of remembering it incorrectly. He proposes that agents draft rule changes and that someone review the proposals together once a day. Seeing several incidents side by side helps a reviewer tell a recurring preference from a one-off exception. He also suggests writing Git log entries like short case briefs. A practical version would record what happened, what decision followed, and why. A later maintainer then has a reason to consult before replacing a rule. This is the intuition behind his reference to Chesterton’s fence: learn what problem a practice solved before changing it. [Nguyen’s proposal](../raw/minhnguyen-agent-rules.md)
+
+Consider an example from this wiki. Suppose a summary leaves out a qualification that changes the author’s conclusion. A proposed rule saying “make every summary longer” would preserve an accidental detail of the fix. An incident note saying “the summary generalized from one team to all teams; keep the original scope when restating a claim” explains both the error and a remedy. The next editor can apply that lesson even to a two-sentence entry.
